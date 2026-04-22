@@ -1,0 +1,2 @@
+Patient_ID,Cancer_Type,Treatment_Regimen,Clinical_Response,Progression_Free_Survival_months,Overall_Survival_months,Total_TC,Total_IC,Total_ST,TC_PDL1_pct,IC_PDL1_pct,ST_PDL1_pct,Conventional_CPS,CPS_category,MSI_raw,MSI_normalized,CPSplusplus_score,CPSplusplus_category,Model_Response_Probability,QC_Flag,N_Cores_Analysed
+02-008,TNBC,Anti-PD-1/PD-L1,Unknown (pilot data),,,8343,9959,8027465,0.0916,0.0491,0.0747,0.1751,Negative (CPS < 1): Unlikely to respond,0.171728,1.831349,0.206042,Low,0.1447,Pass,168
